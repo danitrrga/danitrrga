@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="https://danitrrga.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/danitrrga.vercel.app-12161A?style=flat-square&logo=googlechrome&logoColor=4487D6" alt="Website" />
+  <a href="https://danitrrga.com" target="_blank">
+    <img src="https://img.shields.io/badge/danitrrga.com-12161A?style=flat-square&logo=googlechrome&logoColor=4487D6" alt="Website" />
   </a>
   &nbsp;&nbsp;
   <a href="https://instagram.com/danitrrga" target="_blank">
