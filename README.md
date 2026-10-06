@@ -17,7 +17,7 @@
 
 ### 🚀 About
 
-Studying Applied Physics at the Eindhoven University of Technology (TU/e). I design and build systems merging mathematics, physics, and code, focusing on local-first productivity tools and clean digital workspaces.
+Studying Applied Physics and Applied Maths at the Eindhoven University of Technology (TU/e).
 
 ---
 
