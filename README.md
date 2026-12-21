@@ -1,60 +1,16 @@
-<h1 align="center">Daniel Tárraga</h1>
-<p align="center">
-  <strong>Applied Physics Student at TU/e Eindhoven & Entrepeneur</strong>
-</p>
+<pre>
+daniel@tarraga ─────────────────────────────────────────
+. Role: ................. Student, Cofounder of Castalia
+. Studies: ............ Applied Physics & Maths, TU/e
+. Location: .................. Eindhoven, Netherlands
+. Languages.Code: ................. Python, TypeScript
+. Languages.Real: .................... Spanish, English
 
-<p align="center">
-  <a href="https://danitrrga.com" target="_blank">
-    <img src="https://img.shields.io/badge/danitrrga.com-12161A?style=flat-square&logo=googlechrome&logoColor=4487D6" alt="Website" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://instagram.com/danitrrga" target="_blank">
-    <img src="https://img.shields.io/badge/@danitrrga-12161A?style=flat-square&logo=instagram&logoColor=4487D6" alt="Instagram" />
-  </a>
-</p>
+- Building ─────────────────────────────────────────────
+. <a href="https://github.com/danitrrga/forge">forge</a>: ....... one setup for coding agents everywhere
+. <a href="https://github.com/danitrrga/fwx">fwx</a>: ........... takes a change from idea to merged PR
+. castalia: ..... AI tutor that prepares you for lectures
 
----
-
-### 🚀 About
-
-Studying Applied Physics and Applied Maths at the Eindhoven University of Technology (TU/e).
-
----
-
-### 🛠️ Core Projects
-
-* **[El Portal](https://el-portal-os.vercel.app)** — A personal life dashboard and system controller for digital workflow.
-  `Next.js` `Supabase` `Vercel`
-* **[Vox](https://github.com/danitrrga/vox-stt)** — A lightweight, local Speech-to-Text desktop client.
-  `Tauri` `Rust` `Python`
-* **[nightguard-control](https://github.com/danitrrga/nightguard-control)** — Self-binding hardware-level curfew manager designed to protect sleep hygiene.
-  `Tauri` `Rust` `PowerShell`
-
----
-
-### 🧰 Tech Stack
-
-* **Computation:** 
-  <img src="https://img.shields.io/badge/Python-12161A?style=flat-square&logo=python&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/Pandas-12161A?style=flat-square&logo=pandas&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/TensorFlow-12161A?style=flat-square&logo=tensorflow&logoColor=4487D6" />
-* **Systems:** 
-  <img src="https://img.shields.io/badge/C-12161A?style=flat-square&logo=c&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/C%2B%2B-12161A?style=flat-square&logo=cplusplus&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/Rust-12161A?style=flat-square&logo=rust&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/PowerShell-12161A?style=flat-square&logo=powershell&logoColor=4487D6" />
-* **Frontend & Design:** 
-  <img src="https://img.shields.io/badge/Next.js-12161A?style=flat-square&logo=nextdotjs&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-12161A?style=flat-square&logo=tailwindcss&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/Figma-12161A?style=flat-square&logo=figma&logoColor=4487D6" />
-  <img src="https://img.shields.io/badge/Blender-12161A?style=flat-square&logo=blender&logoColor=4487D6" />
-
----
-
-### 📊 Performance
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=danitrrga&show_icons=true&bg_color=050607&title_color=4487D6&text_color=F4F0E6&icon_color=4487D6&border_color=12161A&hide_border=false" alt="Daniel's GitHub stats" height="150" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danitrrga&layout=compact&bg_color=050607&title_color=4487D6&text_color=F4F0E6&icon_color=4487D6&border_color=12161A&hide_border=false" alt="Top Languages" height="150" />
-</p>
+- Elsewhere ────────────────────────────────────────────
+. <a href="https://danitrrga.com">danitrrga.com</a> · <a href="https://www.youtube.com/@danitrrgacc">YouTube</a> · <a href="https://x.com/danitrrga_">X</a> · <a href="https://instagram.com/danitrrga">Instagram</a>
+</pre>
