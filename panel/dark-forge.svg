@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="20" viewBox="0 184 576 20">
+<style>
+text { font: 16px Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace; fill: #c9d1d9; white-space: pre; }
+.key { fill: #ffa657; } .value { fill: #a5d6ff; } .dots { fill: #616e7f; }
+.number { font-size: 30px; font-weight: bold; fill: #a5d6ff; text-anchor: middle; }
+.label { font-size: 13px; fill: #ffa657; text-anchor: middle; }
+.legend { font-size: 13px; }
+</style>
+<rect width="576" height="430" rx="15" fill="#161b22"/>
+<text x="24" y="38" textLength="528.0" lengthAdjust="spacingAndGlyphs">daniel@tarraga<tspan class="dots"> ────────────────────────────────────────</tspan></text>
+<text x="24" y="58" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">Role</tspan>: <tspan class="dots">................ </tspan><tspan class="value">Student, Cofounder of Castalia</tspan></text>
+<text x="24" y="78" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">Studies</tspan>: <tspan class="dots">.............. </tspan><tspan class="value">Applied Physics &amp; Maths, TU/e</tspan></text>
+<text x="24" y="98" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">Location</tspan>: <tspan class="dots">.................... </tspan><tspan class="value">Eindhoven, Netherlands</tspan></text>
+<text x="24" y="118" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">Languages.Code</tspan>: <tspan class="dots">.................. </tspan><tspan class="value">Python, TypeScript</tspan></text>
+<text x="24" y="138" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan>: <tspan class="dots">.................... </tspan><tspan class="value">Spanish, English</tspan></text>
+<text x="24" y="178" textLength="528.0" lengthAdjust="spacingAndGlyphs">- Building<tspan class="dots"> ────────────────────────────────────────────</tspan></text>
+<text x="24" y="198" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">forge</tspan>: <tspan class="dots">....... </tspan><tspan class="value">one setup for coding agents everywhere</tspan></text>
+<text x="24" y="218" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">fwx</tspan>: <tspan class="dots">.......... </tspan><tspan class="value">takes a change from idea to merged PR</tspan></text>
+<text x="24" y="238" textLength="528.0" lengthAdjust="spacingAndGlyphs"><tspan class="dots">. </tspan><tspan class="key">castalia</tspan>: <tspan class="dots">... </tspan><tspan class="value">AI tutor that prepares you for lectures</tspan></text>
+<text x="24" y="278" textLength="528.0" lengthAdjust="spacingAndGlyphs">- Stats<tspan class="dots"> ───────────────────────────────────────────────</tspan></text>
+<text x="112.0" y="326" class="number">20</text>
+<text x="112.0" y="348" class="label">public repos</text>
+<text x="288.0" y="326" class="number">22</text>
+<text x="288.0" y="348" class="label">stars</text>
+<rect x="200.0" y="302" width="1" height="48" fill="#616e7f" opacity="0.5"/>
+<text x="464.0" y="326" class="number">3,312</text>
+<text x="464.0" y="348" class="label">commits, 30 days</text>
+<rect x="376.0" y="302" width="1" height="48" fill="#616e7f" opacity="0.5"/>
+<clipPath id="bar"><rect x="24" y="370" width="528.0" height="8" rx="4"/></clipPath>
+<rect x="24.0" y="370" width="433.0" height="8" fill="#a5d6ff" clip-path="url(#bar)"/>
+<rect x="455.0" y="370" width="2" height="8" fill="#161b22"/>
+<rect x="457.0" y="370" width="52.8" height="8" fill="#ffa657" clip-path="url(#bar)"/>
+<rect x="507.8" y="370" width="2" height="8" fill="#161b22"/>
+<rect x="509.8" y="370" width="10.6" height="8" fill="#3fb950" clip-path="url(#bar)"/>
+<rect x="518.3" y="370" width="2" height="8" fill="#161b22"/>
+<rect x="520.3" y="370" width="31.7" height="8" fill="#616e7f" clip-path="url(#bar)"/>
+<circle cx="28.0" cy="397" r="4" fill="#a5d6ff"/>
+<text x="38.0" y="401" class="legend">Python 82%</text>
+<circle cx="142.0" cy="397" r="4" fill="#ffa657"/>
+<text x="152.0" y="401" class="legend">TypeScript 10%</text>
+<circle cx="287.2" cy="397" r="4" fill="#3fb950"/>
+<text x="297.2" y="401" class="legend">QML 2%</text>
+<circle cx="370.0" cy="397" r="4" fill="#616e7f"/>
+<text x="380.0" y="401" class="legend">Other 6%</text>
+</svg>

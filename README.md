@@ -1,16 +1,4 @@
-<pre>
-daniel@tarraga ─────────────────────────────────────────
-. Role: ................. Student, Cofounder of Castalia
-. Studies: ............ Applied Physics & Maths, TU/e
-. Location: .................. Eindhoven, Netherlands
-. Languages.Code: ................. Python, TypeScript
-. Languages.Real: .................... Spanish, English
-
-- Building ─────────────────────────────────────────────
-. <a href="https://github.com/danitrrga/forge">forge</a>: ....... one setup for coding agents everywhere
-. <a href="https://github.com/danitrrga/fwx">fwx</a>: ........... takes a change from idea to merged PR
-. castalia: ..... AI tutor that prepares you for lectures
-
-- Elsewhere ────────────────────────────────────────────
-. <a href="https://danitrrga.com">danitrrga.com</a> · <a href="https://www.youtube.com/@danitrrgacc">YouTube</a> · <a href="https://x.com/danitrrga_">X</a> · <a href="https://instagram.com/danitrrga">Instagram</a>
-</pre>
+<p><a href="https://danitrrga.com"><picture><source media="(prefers-color-scheme: dark)" srcset="panel/dark-header.svg"><img align="left" width="576" alt="daniel@tarraga" src="panel/light-header.svg"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="panel/dark-about.svg"><img align="left" width="576" alt=". Role:  Student, Cofounder of Castalia . Studies:  Applied Physics &amp; Maths, TU/e . Location:  Eindhoven, Netherlands . Languages.Code:  Python, TypeScript . Languages.Real:  Spanish, English - Building" src="panel/light-about.svg"></picture><a href="https://github.com/danitrrga/forge"><picture><source media="(prefers-color-scheme: dark)" srcset="panel/dark-forge.svg"><img align="left" width="576" alt=". forge:  one setup for coding agents everywhere" src="panel/light-forge.svg"></picture></a><a href="https://github.com/danitrrga/fwx"><picture><source media="(prefers-color-scheme: dark)" srcset="panel/dark-fwx.svg"><img align="left" width="576" alt=". fwx:  takes a change from idea to merged PR" src="panel/light-fwx.svg"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="panel/dark-rest.svg"><img align="left" width="576" alt=". castalia:  AI tutor that prepares you for lectures - Stats 20 public repos, 22 stars, 3,312 commits, 30 days. Python 82%, TypeScript 10%, QML 2%, Other 6%" src="panel/light-rest.svg"></picture></p>
+<br clear="all">
+<br>
+<p><a href="https://github.com/danitrrga/forge">forge</a> · <a href="https://github.com/danitrrga/fwx">fwx</a> · <a href="https://danitrrga.com">danitrrga.com</a> · <a href="https://www.youtube.com/@danitrrgacc">YouTube</a> · <a href="https://x.com/danitrrga_">X</a> · <a href="https://instagram.com/danitrrga">Instagram</a></p>
