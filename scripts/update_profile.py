@@ -26,8 +26,8 @@ daniel@tarraga ─────────────────────�
 . Languages.Real: .................... Spanish, English
 
 - Building ─────────────────────────────────────────────
-. plasma: ....... one setup for coding agents everywhere
-. apex: ........... takes a change from idea to merged PR
+. plasma: ...... one setup for coding agents everywhere
+. apex: .......... takes a change from idea to merged PR
 . castalia: ..... AI tutor that prepares you for lectures
 """.splitlines()
 
