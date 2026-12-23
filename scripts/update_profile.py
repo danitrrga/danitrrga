@@ -26,8 +26,8 @@ daniel@tarraga ─────────────────────�
 . Languages.Real: .................... Spanish, English
 
 - Building ─────────────────────────────────────────────
-. forge: ....... one setup for coding agents everywhere
-. fwx: ........... takes a change from idea to merged PR
+. plasma: ...... one setup for coding agents everywhere
+. apex: .......... takes a change from idea to merged PR
 . castalia: ..... AI tutor that prepares you for lectures
 """.splitlines()
 
@@ -36,14 +36,14 @@ daniel@tarraga ─────────────────────�
 SLICES = [
     ("header", 0, "https://danitrrga.com"),
     ("about", 1, None),
-    ("forge", 8, f"https://github.com/{USER}/forge"),
-    ("fwx", 9, f"https://github.com/{USER}/fwx"),
+    ("plasma", 8, f"https://github.com/{USER}/plasma"),
+    ("apex", 9, f"https://github.com/{USER}/apex"),
     ("rest", 10, None),
 ]
 
 LINKS = [
-    ("forge", f"https://github.com/{USER}/forge"),
-    ("fwx", f"https://github.com/{USER}/fwx"),
+    ("plasma", f"https://github.com/{USER}/plasma"),
+    ("apex", f"https://github.com/{USER}/apex"),
     ("danitrrga.com", "https://danitrrga.com"),
     ("YouTube", "https://www.youtube.com/@danitrrgacc"),
     ("X", "https://x.com/danitrrga_"),
