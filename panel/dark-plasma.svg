@@ -23,7 +23,7 @@ text { font: 16px Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace; fil
 <text x="288.0" y="326" class="number">23</text>
 <text x="288.0" y="348" class="label">stars</text>
 <rect x="200.0" y="302" width="1" height="48" fill="#616e7f" opacity="0.5"/>
-<text x="464.0" y="326" class="number">3,784</text>
+<text x="464.0" y="326" class="number">3,555</text>
 <text x="464.0" y="348" class="label">commits, 30 days</text>
 <rect x="376.0" y="302" width="1" height="48" fill="#616e7f" opacity="0.5"/>
 <clipPath id="bar"><rect x="24" y="370" width="528.0" height="8" rx="4"/></clipPath>
